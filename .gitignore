@@ -1,0 +1,39 @@
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+build/
+# Ignorar todo en build
+build/
+app/build/
+
+# Excepciones para rastrear APKs
+!app/build/outputs/
+!app/build/outputs/apk/
+!app/build/outputs/apk/**
+!*.apk
+
+# Gradle files
+.gradle/
+
+# Kotlin
+.kotlin/
+
+# IDE settings
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Local configuration file (SDK paths, local keys, etc.)
+local.properties
+
+# OS generated files
+.DS_Store
+Thumbs.db
